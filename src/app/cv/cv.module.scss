@@ -19,9 +19,43 @@
   cursor: pointer;
 }
 
+.actions {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+}
+
+.langs {
+  display: flex;
+  gap: 8px;
+}
+
+.langlink,
+.langactive {
+  font-size: 1.25rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.langlink {
+  opacity: 0.5;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+  }
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
 .back {
   display: inline-block;
-  margin-bottom: 40px;
   color: inherit;
 }
 
@@ -228,8 +262,7 @@
     max-width: none;
   }
 
-  .back,
-  .printbutton {
+  .topbar {
     display: none;
   }
 
