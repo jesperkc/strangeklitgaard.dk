@@ -45,7 +45,7 @@ const jobs: Job[] = [
     projects: [
       {
         name: 'Projectum XPM',
-        text: "Udvikling og optimering af skalerbare og præstationsstærke custom webapplikationer samt komponenter i Power Platformen med fokus på React og TypeScript. I rollen har jeg med PO arbejdet med nye features fra UX/UI-mockup til færdig integration med backend-services og API'er, altid med et skarpt øje for responsive design, brugervenlighed og kodekvalitet. Udover det nære udviklingsarbejde har jeg haft en rolle i kvalitetssikringen gennem code reviews, test og dokumentation.",
+        text: "Udvikling og optimering af skalerbare custom webapplikationer og komponenter i Power Platformen med fokus på React og TypeScript. Fra UX/UI-mockup til færdig integration med backend og API'er, med fokus på responsivt design, brugervenlighed og kodekvalitet, samt code reviews, test og dokumentation.",
       },
     ],
   },
@@ -59,22 +59,22 @@ const jobs: Job[] = [
       {
         name: 'Danish Crown Design Hub',
         stack: 'Vue.js',
-        text: 'Danish Crown havde brug for en hjemmeside til at kommunikere deres nye brand redesign sammen med deres nye corporate website. Denne side var farverig og rig på animationer og videoer samt avancerede sideovergange for at understrege redesignets historie. Bygget til at fungere på mobil, tablet og desktop. (sustainablefuture.danishcrown.com, ikke længere i brug).',
+        text: `En farverig og animationsrig hjemmeside, der fortalte historien om Danish Crowns brand redesign, med videoer og avancerede sideovergange. Bygget i Vue.js til mobil, tablet og desktop (sustainablefuture.danishcrown.com, ikke længere i brug).`,
       },
       {
         name: 'Kontrapunkt.com',
         stack: 'React (Gatsby.js/Typescript), Emotion, Dato CMS',
-        text: 'Kontrapunkt, et internationalt anerkendt brandbureau, ønskede at opgradere deres digitale tilstedeværelse med en ny corporate hjemmeside. Sammen med deres digitale team skabte jeg en spændende ny hjemmeside til dem for at vise det arbejde, de udfører for deres kunder ved hjælp af tekst, grafik, videoer, lyd, Lottie-animationer, mus og scrolleinteraktioner. Hver "case" side blev opbygget af de ansvarlige designere ved hjælp af et CMS, der var knyttet til react-komponenterne, så hver "case" side havde præcis det udseende og følelse, som designeren søgte.',
+        text: `Ny corporate hjemmeside til det internationale brandbureau Kontrapunkt, med tekst, grafik, video, lyd, Lottie-animationer og scrolleinteraktioner. Designerne byggede selv hver case-side i CMS'et ud fra React-komponenter, så hver side fik præcis det udseende, de ønskede.`,
       },
       {
         name: 'Chainalysis.com',
         stack: 'WordPerfect',
-        text: "Sammen med en WordPerfect backend-udvikler og en designer skabte vi en farverig og dynamisk hjemmeside med tung anvendelse af animationer og interaktioner for at formidle Chainalysis' produktlinje.",
+        text: "Farverig og dynamisk hjemmeside med kraftig brug af animation og interaktion til at formidle Chainalysis' produktlinje, bygget sammen med en backend-udvikler og en designer.",
       },
       {
         name: 'Paralenz.com',
         stack: 'React (Meteor.js/Typescript), Shopify',
-        text: 'Paralenz var en dansk virksomhed, der byggede fantastiske undervandskameraer og havde brug for en ny hjemmeside med tilhørende webshop til at vise og sælge deres produkter. Sammen med en talentfuld backend-udvikler og en ambitiøs designer skabte vi en spændende hjemmeside ved hjælp af videoer, animationer, parallakseffekter og 3D (three.js) for at vise deres kameraers evner og designfunktioner.',
+        text: `Hjemmeside og webshop til producenten af undervandskameraer, med video, animationer, parallakseffekter og 3D (three.js) til at vise kameraernes egenskaber. Bygget sammen med en backend-udvikler og en designer.`,
       },
     ],
   },
@@ -88,17 +88,17 @@ const jobs: Job[] = [
       {
         name: 'Falck.dk vedligeholdelse',
         stack: 'Vanilla JS og CSS med C#/Razor',
-        text: 'Ansat, som den eneste frontend-udvikler, til at udføre frontend-arbejde på Falcks hovedwebsite samt deres selvbetjeningssider. Dette omfattede håndtering af mere end 30 eksisterende frontend-komponenter til hovedwebsitet med stor fokus på tilgængelighed og responsivitet samt nyudviklede komponenter. Udover dette vedligeholdtes også selvbetjeningsdelen af Falcks websted, hvor kunder kan logge ind for at administrere deres personlige oplysninger samt interagere med Falck.',
+        text: `Eneste frontend-udvikler på Falcks hovedwebsite og selvbetjeningssider. Vedligehold og nyudvikling af 30+ komponenter med fokus på tilgængelighed og responsivitet.`,
       },
       {
         name: 'Falck.dk opgradering',
         stack: 'React 18, Storybook',
-        text: 'Med beslutningen om at opgradere Falck.dk til at køre på den nyeste version af Episerver/Optimizely CMS og til en DotNet Core backend, porterede jeg det eksisterende websted fra C-sharp/Razor til React 18. Dette indebar at omskrive og refaktorere mere end 30 komponenter fra almindelig HTML og vanilla JS/CSS til React 18 og SCSS samt at rydde op i ubrugte tredjepartsbiblioteker og overskydende kode, hvilket gav webstedet et hastighedsboost samt et bedre overblik over frontend-koden. Alle komponenter blev tilføjet til et nyt Storybook-setup som et komponentbibliotek, så designere kunne kontrollere udseendet og følelsen af hver komponent, og udviklere kunne se implementeringsmulighederne. Udover koden opgraderede jeg deres Gulp-setup til en mere moderne løsning i form af WebPack.',
+        text: `Porterede Falck.dk fra C#/Razor til React 18 ved at omskrive 30+ komponenter til React og SCSS, rydde op i tredjepartsbiblioteker og opgradere build fra Gulp til WebPack. Komponenterne kom i et Storybook-bibliotek til designere og udviklere.`,
       },
       {
         name: 'Behandlings booking web-app',
         stack: 'React 18, Storybook',
-        text: 'De sidste seks måneder hos Falck opstartede og byggede jeg første fase af Falcks nye forbrugerrettede selvbetjeningsweb-app til behandlingsbooking. Denne blev bygget ved hjælp af React oven på en eksisterende booking-backend. Cirka 20 komponenter blev oprettet, der spænder fra brugerdefinerede form-elementer som checkboxe, radioknapper osv. til interaktive kort til valg af behandlingsprofessionelle. Alt blev bygget med stort fokus på responsivitet og tilgængelighed i tæt samarbejde med Falcks interne design- og UX-team. Dette blev placeret oven på et omfattende dynamisk trin-for-trin-flow for hele bookingoplevelsen, som jeg også byggede i React, hvilket vedholdt data gennem bookingflowet og til sidst sendte det til backenden. Det var også et krav, at web-appen skulle være WCAG-kompatibel og fungere problemfrit på mobil, tablet og desktop.',
+        text: `Byggede første fase af Falcks nye selvbetjenings-app til behandlingsbooking i React oven på en eksisterende backend: ca. 20 komponenter og et dynamisk trin-for-trin-flow. WCAG-kompatibel og responsiv, i tæt samarbejde med Falcks design- og UX-team.`,
       },
     ],
   },
@@ -112,7 +112,7 @@ const jobs: Job[] = [
       {
         name: 'education.lego.com',
         stack: 'React (Gatsby), Styled components, Storybook',
-        text: "Frontend-vedligeholdelse og nyudvikling med fokus på tilgængelighed på LEGO's uddannelseswebsite, som er meget brugt af uddannelsesinstitutioner primært i USA og Kina. Teamet havde en meget stor kodebase med et stort antal tilpasselige komponenter forbundet til CMS'et. Alle disse komponenter skulle fungere på alle enheder og understøtte flere sprog, herunder kinesisk mandarin. Det betød, at hver komponent grundigt skulle testes i en række forskellige scenarier, og at der ved opbygningen skulle tages højde for, hvilket indhold indholdsstyrerne kunne tilføre komponenten, så alt så pixel-perfekt ud.",
+        text: 'Vedligehold og nyudvikling med fokus på tilgængelighed på LEGOs uddannelseswebsite, brugt af skoler primært i USA og Kina. Mange CMS-styrede komponenter, der skulle fungere på alle enheder og på flere sprog, bl.a. kinesisk, og tåle forskelligt redaktørindhold.',
       },
     ],
   },
@@ -124,7 +124,7 @@ const jobs: Job[] = [
     projects: [
       {
         name: 'NemLogin projekt',
-        text: 'NETS oplevede en uoverensstemmelse mellem, hvad designere skabte, og hvad udviklerne byggede. Som en del af NETS\' UX-team blev jeg ansat til at "oversætte" design til kode og udvikle WCAG-kompatible pixel-perfekte HTML-prototyper til udviklingsteamet. Dette betød at modtage en komponent i Figma fra UX-teamet, drøfte de mulige anvendelser med dem og skrive HTML og JavaScript-logikken for disse komponenter. Koden blev derefter overleveret til backend-teamet til implementering i deres kode.',
+        text: `Som en del af NETS' UX-team "oversatte" jeg Figma-designs til WCAG-kompatible, pixel-perfekte HTML- og JavaScript-prototyper, som backend-teamet overtog til implementering.`,
       },
     ],
   },
@@ -191,6 +191,24 @@ export default function CV() {
             </a>
           </li>
           <li>
+            <a
+              href="https://www.linkedin.com/in/jesperkc/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://github.com/jesperkc"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+            </a>
+          </li>
+          <li>
             <a href="/CV-Jesper-Strange-Klitgaard.pdf">Download CV som PDF</a>
           </li>
         </ul>
@@ -218,7 +236,11 @@ export default function CV() {
                 <h3 className={styles.company}>{job.company}</h3>
                 {job.role && <p className={styles.role}>{job.role}</p>}
                 {job.keywords && (
-                  <p className={styles.keywords}>Kodeord: {job.keywords}</p>
+                  <ul className={styles.tags}>
+                    {job.keywords.split(', ').map((k) => (
+                      <li key={k}>{k}</li>
+                    ))}
+                  </ul>
                 )}
                 {job.intro && <p>{job.intro}</p>}
                 {job.projects?.map((p) => (

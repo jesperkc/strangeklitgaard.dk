@@ -264,3 +264,29 @@
     border-color: #000;
   }
 }
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: 1px 10px;
+    border: 1px solid #3a3a40;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: #b9b9c0;
+  }
+
+  @media print {
+    li {
+      border-color: #999;
+      color: #000;
+      font-size: 8.5pt;
+    }
+  }
+}

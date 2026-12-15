@@ -250,6 +250,8 @@ function ThreeDeeScene(): JSX.Element {
                       >
                         LinkedIn
                       </a>
+                      <br />
+                      <a href={'/cv'}>CV</a>
                     </p>
                   </div>
                 </div>
