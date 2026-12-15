@@ -22,6 +22,13 @@ export default function RootLayout({
 
   return (
     <html lang="en">
+      <head>
+        <script
+          defer
+          src="https://stats.strangeklitgaard.dk/script.js"
+          data-website-id="0939d4bd-7867-4183-80ec-8d0ef72274f2"
+        ></script>
+      </head>
       <body style={style}>{children}</body>
     </html>
   )
