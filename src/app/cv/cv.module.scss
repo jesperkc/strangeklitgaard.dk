@@ -16,18 +16,11 @@
   color: inherit;
 }
 
-.header {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 24px;
-}
-
 .photo {
-  flex: none;
-  width: 160px;
-  height: 160px;
-  border-radius: 50%;
+  float: right;
+  width: 200px;
+  height: 300px;
+  margin: 0 0 24px 32px;
   object-fit: cover;
   border: 1px solid #3a3a40;
 }
@@ -316,15 +309,16 @@
 
 @media (max-width: 640px) {
   .photo {
-    width: 88px;
-    height: 88px;
+    width: 120px;
+    height: 180px;
+    margin-left: 16px;
   }
 }
 
 @media print {
   .photo {
-    width: 30mm;
-    height: 30mm;
+    width: 40mm;
+    height: 60mm;
     border-color: #999;
   }
 }

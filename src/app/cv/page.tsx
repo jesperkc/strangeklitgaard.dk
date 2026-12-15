@@ -180,17 +180,15 @@ export default function CV() {
         <Link href="/" className={styles.back}>
           ← Forside
         </Link>
-        <div className={styles.header}>
-          <h1 className={styles.title}>Jesper Strange Klitgaard</h1>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            className={styles.photo}
-            src="/cv-profile.webp"
-            alt="Jesper Strange Klitgaard"
-            width={160}
-            height={160}
-          />
-        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          className={styles.photo}
+          src="/cv-profile.webp"
+          alt="Jesper Strange Klitgaard"
+          width={200}
+          height={300}
+        />
+        <h1 className={styles.title}>Jesper Strange Klitgaard</h1>
         <p className={styles.lead}>
           Engageret og passioneret Frontend Udvikler med 25+ års erfaring i
           krydsfeltet mellem webudvikling, interaktionsdesign og digital grafik.
