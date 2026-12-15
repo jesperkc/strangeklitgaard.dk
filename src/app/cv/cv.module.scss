@@ -19,6 +19,10 @@
   cursor: pointer;
 }
 
+.langtoggle {
+  cursor: pointer;
+}
+
 .back {
   display: inline-block;
   margin-bottom: 40px;
@@ -229,6 +233,7 @@
   }
 
   .back,
+  .langtoggle,
   .printbutton {
     display: none;
   }
