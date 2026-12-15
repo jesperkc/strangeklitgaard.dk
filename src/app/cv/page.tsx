@@ -246,7 +246,13 @@ export default function CV() {
                 {job.projects?.map((p) => (
                   <div key={p.name} className={styles.project}>
                     <h4>{p.name}</h4>
-                    {p.stack && <p className={styles.keywords}>{p.stack}</p>}
+                    {p.stack && (
+                      <ul className={styles.tags}>
+                        {p.stack.split(', ').map((k) => (
+                          <li key={k}>{k}</li>
+                        ))}
+                      </ul>
+                    )}
                     <p>{p.text}</p>
                   </div>
                 ))}
