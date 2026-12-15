@@ -1,0 +1,337 @@
+.page {
+  min-height: 100vh;
+  padding: 80px 40px;
+  background-color: #0e0e10;
+  color: #e8e6e3;
+}
+
+.inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.printbutton {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 40px;
+  color: inherit;
+}
+
+.intro {
+  display: flow-root;
+}
+
+.photo {
+  float: right;
+  width: 200px;
+  height: 300px;
+  margin: 0 0 24px 32px;
+  object-fit: cover;
+  border: 1px solid #3a3a40;
+}
+
+.title {
+  font-family: var(--cvheadingfont), sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  line-height: 1.05;
+  margin: 0 0 24px;
+}
+
+.heading {
+  font-family: var(--cvheadingfont), sans-serif;
+  font-weight: 700;
+  font-size: 1.75rem;
+  margin: 56px 0 16px;
+}
+
+.lead {
+  font-size: 1.35rem;
+  line-height: 1.5;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+
+  a {
+    color: inherit;
+  }
+}
+
+.job {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 0 40px;
+  padding-bottom: 40px;
+}
+
+.period {
+  font-family: var(--cvheadingfont), sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding-top: 2px;
+}
+
+.content {
+  position: relative;
+  padding-left: 32px;
+
+  // timeline line and dot
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 10px;
+    bottom: -40px;
+    width: 1px;
+    background: #3a3a40;
+  }
+  &::after {
+    content: '';
+    position: absolute;
+    left: -4px;
+    top: 6px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #e8e6e3;
+  }
+}
+
+.job:last-of-type .content::before {
+  bottom: 0;
+}
+
+.role {
+  font-size: 1.1rem;
+  margin: 0 0 12px;
+}
+
+.company {
+  font-family: var(--cvheadingfont), sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin: 0 0 6px;
+  color: #fff;
+}
+
+.keywords {
+  font-style: italic;
+  color: #9a9aa2;
+}
+
+@media (max-width: 640px) {
+  .job {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .content {
+    padding-left: 20px;
+  }
+}
+
+.project {
+  margin-top: 20px;
+
+  h4 {
+    font-family: var(--cvheadingfont), sans-serif;
+    font-weight: 700;
+    margin: 0 0 4px;
+    font-size: 1.1rem;
+  }
+  p {
+    margin: 0;
+  }
+}
+
+.page p,
+.page li {
+  font-size: 1.1rem;
+  line-height: 1.55;
+}
+
+.skills {
+  margin: 0;
+}
+
+.skillRow {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 0 40px;
+  padding: 6px 0;
+
+  dt {
+    font-family: var(--cvheadingfont), sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+  dd {
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.55;
+  }
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
+// Freelance period: an outlined box sitting on the timeline
+.freelance {
+  padding-left: 0;
+
+  &::after {
+    display: none;
+  }
+}
+
+.box {
+  position: relative;
+  z-index: 1;
+  margin-left: -16px;
+  padding: 20px 24px 24px 32px;
+  border: 1px solid #e8e6e3;
+  border-radius: 8px;
+  background: #0e0e10;
+
+}
+
+@media (max-width: 640px) {
+  .box {
+    padding: 16px;
+  }
+}
+
+@media print {
+  .page {
+    min-height: 0;
+    padding: 0;
+    background: #fff;
+    color: #000;
+  }
+
+  .inner {
+    max-width: none;
+  }
+
+  .back,
+  .printbutton {
+    display: none;
+  }
+
+  .title {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+  }
+
+  .heading {
+    margin: 28px 0 10px;
+    font-size: 1.3rem;
+    break-after: avoid;
+  }
+
+  .page p,
+  .page li,
+  .skillRow dd {
+    font-size: 10pt;
+    line-height: 1.4;
+    color: #000;
+  }
+
+  .lead {
+    font-size: 11pt;
+  }
+
+  .keywords,
+  .period {
+    color: #444;
+  }
+
+  .company {
+    color: #000;
+  }
+
+  .job {
+    padding-bottom: 20px;
+    break-inside: auto;
+  }
+
+  .project {
+    break-inside: avoid;
+  }
+
+  .content::before {
+    background: #999;
+  }
+  .content::after {
+    background: #000;
+  }
+
+  .box {
+    background: #fff;
+    border-color: #000;
+  }
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: 1px 10px;
+    border: 1px solid #3a3a40;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: #b9b9c0;
+  }
+
+  @media print {
+    li {
+      border-color: #999;
+      color: #000;
+      font-size: 8.5pt;
+    }
+  }
+}
+
+@media print {
+  .experience {
+    break-before: page;
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .photo {
+    width: 120px;
+    height: 180px;
+    margin-left: 16px;
+  }
+}
+
+@media print {
+  .photo {
+    width: 40mm;
+    height: 60mm;
+    border-color: #999;
+  }
+}

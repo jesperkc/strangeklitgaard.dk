@@ -312,3 +312,14 @@ svg {
     transform: rotate(0deg);
   }
 }
+
+/* Let the document flow across pages when printing */
+@media print {
+  html,
+  body {
+    height: auto;
+    overflow: visible;
+    background: #fff;
+    color: #000;
+  }
+}
