@@ -192,26 +192,28 @@ export default function CV() {
         {jobs.map((job) => (
           <section key={job.period + job.company} className={styles.job}>
             <div className={styles.period}>{job.period}</div>
-            <h3 className={styles.company}>{job.company}</h3>
-            {job.role && <p className={styles.role}>{job.role}</p>}
-            {job.keywords && (
-              <p className={styles.keywords}>Kodeord: {job.keywords}</p>
-            )}
-            {job.intro && <p>{job.intro}</p>}
-            {job.projects?.map((p) => (
-              <div key={p.name} className={styles.project}>
-                <h4>{p.name}</h4>
-                {p.stack && <p className={styles.keywords}>{p.stack}</p>}
-                <p>{p.text}</p>
-              </div>
-            ))}
-            {job.bullets && (
-              <ul>
-                {job.bullets.map((b) => (
-                  <li key={b}>{b}</li>
-                ))}
-              </ul>
-            )}
+            <div className={styles.content}>
+              {job.role && <p className={styles.role}>{job.role}</p>}
+              <h3 className={styles.company}>{job.company}</h3>
+              {job.keywords && (
+                <p className={styles.keywords}>Kodeord: {job.keywords}</p>
+              )}
+              {job.intro && <p>{job.intro}</p>}
+              {job.projects?.map((p) => (
+                <div key={p.name} className={styles.project}>
+                  <h4>{p.name}</h4>
+                  {p.stack && <p className={styles.keywords}>{p.stack}</p>}
+                  <p>{p.text}</p>
+                </div>
+              ))}
+              {job.bullets && (
+                <ul>
+                  {job.bullets.map((b) => (
+                    <li key={b}>{b}</li>
+                  ))}
+                </ul>
+              )}
+            </div>
           </section>
         ))}
       </div>
