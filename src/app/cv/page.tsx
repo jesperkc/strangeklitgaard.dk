@@ -180,51 +180,53 @@ export default function CV() {
         <Link href="/" className={styles.back}>
           ← Forside
         </Link>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          className={styles.photo}
-          src="/cv-profile.webp"
-          alt="Jesper Strange Klitgaard"
-          width={200}
-          height={300}
-        />
-        <h1 className={styles.title}>Jesper Strange Klitgaard</h1>
-        <p className={styles.lead}>
-          Engageret og passioneret Frontend Udvikler med 25+ års erfaring i
-          krydsfeltet mellem webudvikling, interaktionsdesign og digital grafik.
-          Jeg brænder for at skabe fremragende brugeroplevelser, hvor æstetik og
-          funktionalitet går hånd i hånd – løftet af et skarpt øje for
-          designdetaljer, gennemtænkt UI/UX og gennemtænkte
-          interaktionsanimationer.
-        </p>
-        <ul className={styles.meta}>
-          <li>
-            <a href="mailto:jesper@strangeklitgaard.dk">
-              jesper@strangeklitgaard.dk
-            </a>
-          </li>
-          <li>
-            <a
-              href="https://www.linkedin.com/in/jesperkc/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              LinkedIn
-            </a>
-          </li>
-          <li>
-            <a
-              href="https://github.com/jesperkc"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub
-            </a>
-          </li>
-          <li>
-            <a href="/CV-Jesper-Strange-Klitgaard.pdf">Download CV som PDF</a>
-          </li>
-        </ul>
+        <div className={styles.intro}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            className={styles.photo}
+            src="/cv-profile.webp"
+            alt="Jesper Strange Klitgaard"
+            width={200}
+            height={300}
+          />
+          <h1 className={styles.title}>Jesper Strange Klitgaard</h1>
+          <p className={styles.lead}>
+            Engageret og passioneret Frontend Udvikler med 25+ års erfaring i
+            krydsfeltet mellem webudvikling, interaktionsdesign og digital
+            grafik. Jeg brænder for at skabe fremragende brugeroplevelser, hvor
+            æstetik og funktionalitet går hånd i hånd – løftet af et skarpt øje
+            for designdetaljer, gennemtænkt UI/UX og gennemtænkte
+            interaktionsanimationer.
+          </p>
+          <ul className={styles.meta}>
+            <li>
+              <a href="mailto:jesper@strangeklitgaard.dk">
+                jesper@strangeklitgaard.dk
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/jesperkc/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/jesperkc"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="/CV-Jesper-Strange-Klitgaard.pdf">Download CV som PDF</a>
+            </li>
+          </ul>
+        </div>
 
         <h2 className={styles.heading}>Nøgleord &amp; teknologier</h2>
         <dl className={styles.skills}>
