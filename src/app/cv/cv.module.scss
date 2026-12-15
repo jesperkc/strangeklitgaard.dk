@@ -94,15 +94,15 @@
 }
 
 .role {
-  font-size: 1.3rem;
-  margin: 0;
+  font-size: 1.1rem;
+  margin: 0 0 12px;
 }
 
 .company {
   font-family: var(--cvheadingfont), sans-serif;
   font-weight: 700;
   font-size: 1.15rem;
-  margin: 4px 0 12px;
+  margin: 0 0 6px;
   color: #fff;
 }
 
@@ -186,9 +186,6 @@
   border-radius: 8px;
   background: #0e0e10;
 
-  .company {
-    margin-top: 0;
-  }
 }
 
 @media (max-width: 640px) {

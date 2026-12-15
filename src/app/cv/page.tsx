@@ -28,12 +28,12 @@ type Job = {
 
 const skills: [string, string][] = [
   ['Fokus', 'User-experience, User-interaction, Animation, Design'],
-  ['Kerne', 'CSS, HTML, JavaScript, C-Sharp'],
+  ['Kerne', 'TypeScript, JavaScript, CSS, HTML, C-Sharp'],
   [
     'Frameworks',
     'React, Gatsby, Vue, Next, Meteor, Anime, Lottie, Three, Knockout, jQuery',
   ],
-  ['Værktøjer', 'Figma, Sketch, Photoshop, Unity, Flash, Flex'],
+  ['Værktøjer', 'Claude, Gemini, Figma, Sketch, Photoshop, Unity, Flash, Flex'],
 ]
 
 const jobs: Job[] = [
@@ -215,8 +215,8 @@ export default function CV() {
               }`}
             >
               <div className={job.freelance ? styles.box : undefined}>
-                {job.role && <p className={styles.role}>{job.role}</p>}
                 <h3 className={styles.company}>{job.company}</h3>
+                {job.role && <p className={styles.role}>{job.role}</p>}
                 {job.keywords && (
                   <p className={styles.keywords}>Kodeord: {job.keywords}</p>
                 )}
