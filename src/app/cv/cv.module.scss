@@ -290,3 +290,10 @@
     }
   }
 }
+
+@media print {
+  .experience {
+    break-before: page;
+    margin-top: 0;
+  }
+}

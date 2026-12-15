@@ -238,7 +238,7 @@ export default function CV() {
           ))}
         </dl>
 
-        <h2 className={styles.heading}>Erfaring</h2>
+        <h2 className={`${styles.heading} ${styles.experience}`}>Erfaring</h2>
         {jobs.map((job) => (
           <section key={job.period + job.company} className={styles.job}>
             <div className={styles.period}>{job.period}</div>
