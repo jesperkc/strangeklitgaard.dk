@@ -4,7 +4,7 @@ export const en: CvContent = {
   lang: 'en',
   path: '/cv/en',
   backLabel: '← Home',
-  title: 'CV – Jesper Strange Klitgaard',
+  title: 'Jesper Strange Klitgaard CV - EN',
   description:
     'CV for Jesper Strange Klitgaard, frontend developer with 25+ years of experience.',
   lead: 'Dedicated and passionate Frontend Developer with 25+ years of experience at the intersection of web development, interaction design and digital graphics. I am driven by creating outstanding user experiences where aesthetics and functionality go hand in hand – backed by a sharp eye for design details, well-considered UI/UX and thoughtful interaction animations.',
