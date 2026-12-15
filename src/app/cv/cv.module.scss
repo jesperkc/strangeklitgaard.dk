@@ -16,6 +16,22 @@
   color: inherit;
 }
 
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.photo {
+  flex: none;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #3a3a40;
+}
+
 .title {
   font-family: var(--cvheadingfont), sans-serif;
   font-weight: 700;
@@ -295,5 +311,20 @@
   .experience {
     break-before: page;
     margin-top: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .photo {
+    width: 88px;
+    height: 88px;
+  }
+}
+
+@media print {
+  .photo {
+    width: 30mm;
+    height: 30mm;
+    border-color: #999;
   }
 }
