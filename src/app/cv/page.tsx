@@ -36,6 +36,11 @@ const skills: [string, string][] = [
   ['Værktøjer', 'Claude, Gemini, Figma, Sketch, Photoshop, Unity, Flash, Flex'],
 ]
 
+const languages: [string, string][] = [
+  ['Engelsk', 'Flydende'],
+  ['Dansk', 'Modersmål'],
+]
+
 const jobs: Job[] = [
   {
     period: '2024 > 2026',
@@ -219,6 +224,16 @@ export default function CV() {
             <div key={label} className={styles.skillRow}>
               <dt>{label}</dt>
               <dd>{items}</dd>
+            </div>
+          ))}
+        </dl>
+
+        <h2 className={styles.heading}>Sprog</h2>
+        <dl className={styles.skills}>
+          {languages.map(([label, level]) => (
+            <div key={label} className={styles.skillRow}>
+              <dt>{label}</dt>
+              <dd>{level}</dd>
             </div>
           ))}
         </dl>
