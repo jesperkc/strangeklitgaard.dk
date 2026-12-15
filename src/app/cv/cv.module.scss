@@ -140,3 +140,30 @@
   font-size: 1.1rem;
   line-height: 1.55;
 }
+
+.skills {
+  margin: 0;
+}
+
+.skillRow {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 0 40px;
+  padding: 6px 0;
+
+  dt {
+    font-family: var(--cvheadingfont), sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+  dd {
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.55;
+  }
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}

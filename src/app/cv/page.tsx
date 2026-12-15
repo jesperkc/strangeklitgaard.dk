@@ -25,6 +25,16 @@ type Job = {
   bullets?: string[]
 }
 
+const skills: [string, string][] = [
+  ['Fokus', 'User-experience, User-interaction, Animation, Design'],
+  ['Kerne', 'CSS, HTML, JavaScript, C-Sharp'],
+  [
+    'Frameworks',
+    'React, Gatsby, Vue, Next, Meteor, Anime, Lottie, Three, Knockout, jQuery',
+  ],
+  ['Værktøjer', 'Figma, Sketch, Photoshop, Unity, Flash, Flex'],
+]
+
 const jobs: Job[] = [
   {
     period: '2024 > 2026',
@@ -181,12 +191,14 @@ export default function CV() {
         </ul>
 
         <h2 className={styles.heading}>Nøgleord &amp; teknologier</h2>
-        <p>User-experience, User-interaction, Animation, Design</p>
-        <p>CSS, HTML, JavaScript, C-Sharp</p>
-        <p>
-          React, Gatsby, Vue, Next, Meteor, Anime, Lottie, Three, Knockout,
-          Unity, Figma, Sketch, Photoshop, jQuery, Flash, Flex
-        </p>
+        <dl className={styles.skills}>
+          {skills.map(([label, items]) => (
+            <div key={label} className={styles.skillRow}>
+              <dt>{label}</dt>
+              <dd>{items}</dd>
+            </div>
+          ))}
+        </dl>
 
         <h2 className={styles.heading}>Erfaring</h2>
         {jobs.map((job) => (
