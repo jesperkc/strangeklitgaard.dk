@@ -10,6 +10,15 @@
   margin: 0 auto;
 }
 
+.printbutton {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
 .back {
   display: inline-block;
   margin-bottom: 40px;
@@ -220,7 +229,7 @@
   }
 
   .back,
-  .meta a[href$='.pdf'] {
+  .printbutton {
     display: none;
   }
 

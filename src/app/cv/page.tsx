@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Source_Sans_3 } from 'next/font/google'
 import styles from './cv.module.scss'
+import PrintButton from './print-button'
 
 const headingFont = Source_Sans_3({
   subsets: ['latin'],
@@ -223,7 +224,7 @@ export default function CV() {
               </a>
             </li>
             <li>
-              <a href="/CV-Jesper-Strange-Klitgaard.pdf">Download CV som PDF</a>
+              <PrintButton />
             </li>
           </ul>
         </div>
