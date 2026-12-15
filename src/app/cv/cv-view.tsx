@@ -21,9 +21,12 @@ export default function CvView({ c }: { c: CvContent }) {
       }
     >
       <div className={styles.inner}>
-        <Link href="/" className={styles.back}>
-          {c.backLabel}
-        </Link>
+        <div className={styles.topbar}>
+          <Link href="/" className={styles.back}>
+            {c.backLabel}
+          </Link>
+          <PrintButton label={c.printLabel} />
+        </div>
         <div className={styles.intro}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -47,16 +50,7 @@ export default function CvView({ c }: { c: CvContent }) {
                 target="_blank"
                 rel="noreferrer"
               >
-                LinkedIn
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://github.com/jesperkc"
-                target="_blank"
-                rel="noreferrer"
-              >
-                GitHub
+                linkedin.com/in/jesperkc
               </a>
             </li>
             <li>
@@ -67,9 +61,6 @@ export default function CvView({ c }: { c: CvContent }) {
               >
                 {c.otherLabel}
               </Link>
-            </li>
-            <li>
-              <PrintButton label={c.printLabel} />
             </li>
           </ul>
         </div>

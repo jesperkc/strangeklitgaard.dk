@@ -23,9 +23,16 @@
   cursor: pointer;
 }
 
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
 .back {
   display: inline-block;
-  margin-bottom: 40px;
   color: inherit;
 }
 
@@ -232,9 +239,8 @@
     max-width: none;
   }
 
-  .back,
-  .langtoggle,
-  .printbutton {
+  .topbar,
+  .langtoggle {
     display: none;
   }
 
