@@ -3,8 +3,6 @@ import type { CvContent } from './cv-types'
 export const en: CvContent = {
   lang: 'en',
   path: '/cv/en',
-  otherPath: '/cv',
-  otherLabel: 'Dansk',
   backLabel: '← Home',
   title: 'CV – Jesper Strange Klitgaard',
   description:

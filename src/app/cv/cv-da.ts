@@ -143,8 +143,6 @@ const daJobs: Job[] = [
 export const da: CvContent = {
   lang: 'da',
   path: '/cv',
-  otherPath: '/cv/en',
-  otherLabel: 'English',
   backLabel: '← Forside',
   title: 'CV – Jesper Strange Klitgaard',
   description:

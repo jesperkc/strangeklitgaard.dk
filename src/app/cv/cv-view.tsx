@@ -25,7 +25,40 @@ export default function CvView({ c }: { c: CvContent }) {
           <Link href="/" className={styles.back}>
             {c.backLabel}
           </Link>
-          <PrintButton label={c.printLabel} />
+          <div className={styles.actions}>
+            <nav className={styles.langs} aria-label="Language">
+              {(
+                [
+                  ['da', '/cv', '🇩🇰', 'Dansk'],
+                  ['en', '/cv/en', '🇬🇧', 'English'],
+                ] as const
+              ).map(([code, href, flag, name]) =>
+                code === c.lang ? (
+                  <span
+                    key={code}
+                    className={styles.langactive}
+                    aria-label={name}
+                    aria-current="true"
+                  >
+                    {flag}
+                  </span>
+                ) : (
+                  <Link
+                    key={code}
+                    href={href}
+                    hrefLang={code}
+                    lang={code}
+                    className={styles.langlink}
+                    aria-label={name}
+                    title={name}
+                  >
+                    {flag}
+                  </Link>
+                ),
+              )}
+            </nav>
+            <PrintButton label={c.printLabel} />
+          </div>
         </div>
         <div className={styles.intro}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -52,15 +85,6 @@ export default function CvView({ c }: { c: CvContent }) {
               >
                 linkedin.com/in/jesperkc
               </a>
-            </li>
-            <li>
-              <Link
-                href={c.otherPath}
-                className={styles.langtoggle}
-                hrefLang={c.lang === 'da' ? 'en' : 'da'}
-              >
-                {c.otherLabel}
-              </Link>
             </li>
           </ul>
         </div>

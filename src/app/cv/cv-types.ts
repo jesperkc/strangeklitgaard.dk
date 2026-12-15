@@ -13,8 +13,6 @@ export type Job = {
 export type CvContent = {
   lang: string
   path: string
-  otherPath: string
-  otherLabel: string
   backLabel: string
   title: string
   description: string

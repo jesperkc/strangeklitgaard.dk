@@ -19,8 +19,31 @@
   cursor: pointer;
 }
 
-.langtoggle {
-  cursor: pointer;
+.actions {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+}
+
+.langs {
+  display: flex;
+  gap: 8px;
+}
+
+.langlink,
+.langactive {
+  font-size: 1.25rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.langlink {
+  opacity: 0.5;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+  }
 }
 
 .topbar {
@@ -239,8 +262,7 @@
     max-width: none;
   }
 
-  .topbar,
-  .langtoggle {
+  .topbar {
     display: none;
   }
 
