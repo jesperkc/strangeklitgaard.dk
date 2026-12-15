@@ -1,6 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { Source_Sans_3 } from 'next/font/google'
 import styles from './cv.module.scss'
+
+const headingFont = Source_Sans_3({
+  subsets: ['latin'],
+  weight: ['600', '700'],
+})
 
 export const metadata: Metadata = {
   title: 'CV – Jesper Strange Klitgaard',
@@ -143,7 +149,13 @@ const jobs: Job[] = [
 
 export default function CV() {
   return (
-    <main className={styles.page} lang="da">
+    <main
+      className={styles.page}
+      lang="da"
+      style={
+        { '--cvheadingfont': headingFont.style.fontFamily } as React.CSSProperties
+      }
+    >
       <div className={styles.inner}>
         <Link href="/" className={styles.back}>
           ← Forside
