@@ -167,3 +167,32 @@
     gap: 2px;
   }
 }
+
+// Freelance period: an outlined box sitting on the timeline
+.freelance {
+  padding-left: 0;
+
+  &::after {
+    display: none;
+  }
+}
+
+.box {
+  position: relative;
+  z-index: 1;
+  margin-left: -16px;
+  padding: 20px 24px 24px 32px;
+  border: 1px solid #e8e6e3;
+  border-radius: 8px;
+  background: #0e0e10;
+
+  .company {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .box {
+    padding: 16px;
+  }
+}

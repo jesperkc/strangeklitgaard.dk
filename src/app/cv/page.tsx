@@ -16,6 +16,7 @@ export const metadata: Metadata = {
 
 type Project = { name: string; stack?: string; text: string }
 type Job = {
+  freelance?: boolean
   period: string
   company: string
   role?: string
@@ -51,6 +52,7 @@ const jobs: Job[] = [
   {
     period: '2018 > 2024',
     company: 'Freelance Frontend udvikler',
+    freelance: true,
     intro:
       'Arbejder på et bredt spektrum af projekter for både mindre og større virksomheder, og leverer komplette full-stack website-løsninger ved hjælp af mange forskellige tech-stacks. Udvalgte projekter:',
     projects: [
@@ -138,7 +140,8 @@ const jobs: Job[] = [
     period: '2009 > 2017',
     company: 'eBay Scandinavia',
     role: 'Senior Frontend udvikler',
-    keywords: 'Javascript, Typescript, ES6, Responsive design, WCAG compliant HTML5, C#',
+    keywords:
+      'Javascript, Typescript, ES6, Responsive design, WCAG compliant HTML5, C#',
     intro:
       'Udvikler på et internt system for bilforhandlere kaldet Bilinfo. Ledte frontend-udviklingen under migrationen fra en gammel Windows-applikation til en moderne webapplikation.',
   },
@@ -151,7 +154,7 @@ const jobs: Job[] = [
     bullets: [
       'Overtog udviklingen og vedligeholdelsen af et internt tidsregistreringssystem skrevet i Classic ASP og MySQL.',
       "Udviklede utallige hjemmesider og tilhørende CMS'er til forskellige bilforhandlere.",
-      "Udviklede 500+ flash-bannere til BilBasen.",
+      'Udviklede 500+ flash-bannere til BilBasen.',
       'Og meget mere.',
     ],
   },
@@ -163,7 +166,9 @@ export default function CV() {
       className={styles.page}
       lang="da"
       style={
-        { '--cvheadingfont': headingFont.style.fontFamily } as React.CSSProperties
+        {
+          '--cvheadingfont': headingFont.style.fontFamily,
+        } as React.CSSProperties
       }
     >
       <div className={styles.inner}>
@@ -173,10 +178,10 @@ export default function CV() {
         <h1 className={styles.title}>Jesper Strange Klitgaard</h1>
         <p className={styles.lead}>
           Engageret og passioneret Frontend Udvikler med 25+ års erfaring i
-          krydsfeltet mellem webudvikling, interaktionsdesign og digital
-          grafik. Jeg brænder for at skabe fremragende brugeroplevelser, hvor
-          æstetik og funktionalitet går hånd i hånd – løftet af et skarpt øje
-          for designdetaljer, gennemtænkt UI/UX og gennemtænkte
+          krydsfeltet mellem webudvikling, interaktionsdesign og digital grafik.
+          Jeg brænder for at skabe fremragende brugeroplevelser, hvor æstetik og
+          funktionalitet går hånd i hånd – løftet af et skarpt øje for
+          designdetaljer, gennemtænkt UI/UX og gennemtænkte
           interaktionsanimationer.
         </p>
         <ul className={styles.meta}>
@@ -204,27 +209,33 @@ export default function CV() {
         {jobs.map((job) => (
           <section key={job.period + job.company} className={styles.job}>
             <div className={styles.period}>{job.period}</div>
-            <div className={styles.content}>
-              {job.role && <p className={styles.role}>{job.role}</p>}
-              <h3 className={styles.company}>{job.company}</h3>
-              {job.keywords && (
-                <p className={styles.keywords}>Kodeord: {job.keywords}</p>
-              )}
-              {job.intro && <p>{job.intro}</p>}
-              {job.projects?.map((p) => (
-                <div key={p.name} className={styles.project}>
-                  <h4>{p.name}</h4>
-                  {p.stack && <p className={styles.keywords}>{p.stack}</p>}
-                  <p>{p.text}</p>
-                </div>
-              ))}
-              {job.bullets && (
-                <ul>
-                  {job.bullets.map((b) => (
-                    <li key={b}>{b}</li>
-                  ))}
-                </ul>
-              )}
+            <div
+              className={`${styles.content} ${
+                job.freelance ? styles.freelance : ''
+              }`}
+            >
+              <div className={job.freelance ? styles.box : undefined}>
+                {job.role && <p className={styles.role}>{job.role}</p>}
+                <h3 className={styles.company}>{job.company}</h3>
+                {job.keywords && (
+                  <p className={styles.keywords}>Kodeord: {job.keywords}</p>
+                )}
+                {job.intro && <p>{job.intro}</p>}
+                {job.projects?.map((p) => (
+                  <div key={p.name} className={styles.project}>
+                    <h4>{p.name}</h4>
+                    {p.stack && <p className={styles.keywords}>{p.stack}</p>}
+                    <p>{p.text}</p>
+                  </div>
+                ))}
+                {job.bullets && (
+                  <ul>
+                    {job.bullets.map((b) => (
+                      <li key={b}>{b}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
             </div>
           </section>
         ))}
