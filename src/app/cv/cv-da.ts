@@ -47,7 +47,7 @@ const daJobs: Job[] = [
       },
       {
         name: 'Chainalysis.com',
-        stack: 'WordPerfect',
+        stack: 'WordPress',
         text: "Farverig og dynamisk hjemmeside med kraftig brug af animation og interaktion til at formidle Chainalysis' produktlinje, bygget sammen med en backend-udvikler og en designer.",
       },
       {

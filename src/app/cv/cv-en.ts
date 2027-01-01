@@ -57,7 +57,7 @@ export const en: CvContent = {
         },
         {
           name: 'Chainalysis.com',
-          stack: 'WordPerfect',
+          stack: 'WordPress',
           text: 'Colourful and dynamic website making heavy use of animation and interaction to present Chainalysis’ product line, built together with a backend developer and a designer.',
         },
         {
